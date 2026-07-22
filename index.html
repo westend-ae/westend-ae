@@ -3,105 +3,143 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>West End Advertising | Signage & Branding UAE</title>
-  <meta name="description" content="West End Advertising offers premium signage, ACP signboards, 3D letters, LED signs, glass stickers, vehicle branding, and advertising solutions in UAE." />
+  <meta name="theme-color" content="#090a0f" />
+  <title>Westend Advertising | Signage & Branding UAE</title>
+  <meta name="description" content="Westend Advertising provides premium signboards, 3D letters, LED signage, ACP cladding, glass stickers, vehicle branding and installation services across the UAE." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="header">
-    <nav class="nav">
-      <a href="#" class="logo">WEST END <span>ADVERTISING</span></a>
-      <button class="menu-btn" id="menuBtn">☰</button>
+  <div class="page-glow glow-one"></div>
+  <div class="page-glow glow-two"></div>
+
+  <header class="header" id="top">
+    <nav class="nav container">
+      <a class="brand" href="#home" aria-label="Westend Advertising home">
+        <img src="assets/westend-logo.png" alt="Westend Advertising" />
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
       <div class="nav-links" id="navLinks">
         <a href="#home">Home</a>
         <a href="#services">Services</a>
         <a href="#portfolio">Portfolio</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
+        <a class="nav-cta" href="https://wa.me/971525823455" target="_blank" rel="noopener">Get a Quote</a>
       </div>
     </nav>
   </header>
 
-  <section class="hero" id="home">
-    <div class="hero-content">
-      <p class="tag">Premium Signage & Branding Solutions</p>
-      <h1>We Design, Manufacture & Install Professional Signage</h1>
-      <p class="hero-text">
-        ACP signboards, 3D acrylic letters, LED signage, light boxes, glass stickers,
-        vehicle branding and complete advertising solutions across UAE.
-      </p>
-      <div class="hero-buttons">
-        <a class="btn primary" href="https://wa.me/971525823455" target="_blank">WhatsApp Now</a>
-        <a class="btn secondary" href="#services">View Services</a>
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span></span> Signage • Branding • Installation</div>
+        <h1>Make your business <em>impossible to miss.</em></h1>
+        <p class="hero-text">Premium signboards, LED letters, ACP cladding, glass graphics, vehicle branding and complete advertising solutions—designed, produced and installed with clean finishing.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://wa.me/971525823455" target="_blank" rel="noopener">WhatsApp Now <span>↗</span></a>
+          <a class="btn btn-ghost" href="#portfolio">View Our Work</a>
+        </div>
+        <div class="trust-row">
+          <div><strong>Design</strong><span>Creative concepts</span></div>
+          <div><strong>Production</strong><span>Quality materials</span></div>
+          <div><strong>Installation</strong><span>Professional finishing</span></div>
+        </div>
       </div>
-    </div>
-    <div class="hero-card">
-      <div class="mock-sign">
-        <span>WEST END</span>
-        <small>Advertising Works</small>
+
+      <div class="hero-visual reveal delay-1" aria-hidden="true">
+        <div class="visual-frame">
+          <div class="frame-top"><span></span><span></span><span></span></div>
+          <div class="building-line"></div>
+          <div class="hero-sign">
+            <img src="assets/westend-logo.png" alt="" />
+          </div>
+          <div class="light-floor"></div>
+          <div class="spec-card spec-one"><span>01</span><b>3D Letters</b><small>Premium depth</small></div>
+          <div class="spec-card spec-two"><span>02</span><b>LED Signage</b><small>Day & night visibility</small></div>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="section" id="services">
-    <p class="section-tag">What We Do</p>
-    <h2>Our Services</h2>
-    <div class="grid services-grid">
-      <div class="card"><h3>ACP Signboards</h3><p>Modern ACP cladding signboards with premium finishing.</p></div>
-      <div class="card"><h3>3D Acrylic Letters</h3><p>Raised acrylic letters with clean professional depth.</p></div>
-      <div class="card"><h3>LED Signage</h3><p>Front-lit, back-lit and edge-lit signage for day and night visibility.</p></div>
-      <div class="card"><h3>Light Boxes</h3><p>Indoor and outdoor illuminated display boards.</p></div>
-      <div class="card"><h3>Glass Stickers</h3><p>Supermarket, restaurant, office and retail window graphics.</p></div>
-      <div class="card"><h3>Vehicle Branding</h3><p>Creative vehicle stickers and branding for business promotion.</p></div>
-      <div class="card"><h3>Wall Graphics</h3><p>Interior branding, wall stickers and decorative graphics.</p></div>
-      <div class="card"><h3>Installation</h3><p>Safe and neat installation with professional site finishing.</p></div>
-    </div>
-  </section>
+    <section class="marquee" aria-label="Services highlights">
+      <div class="marquee-track">
+        <span>3D SIGN BOARDS</span><i>✦</i><span>ACP CLADDING</span><i>✦</i><span>LED LETTERS</span><i>✦</i><span>GLASS STICKERS</span><i>✦</i><span>VEHICLE BRANDING</span><i>✦</i><span>LIGHT BOXES</span><i>✦</i>
+        <span>3D SIGN BOARDS</span><i>✦</i><span>ACP CLADDING</span><i>✦</i><span>LED LETTERS</span><i>✦</i><span>GLASS STICKERS</span><i>✦</i><span>VEHICLE BRANDING</span><i>✦</i><span>LIGHT BOXES</span><i>✦</i>
+      </div>
+    </section>
 
-  <section class="section dark" id="portfolio">
-    <p class="section-tag">Our Work</p>
-    <h2>Portfolio Showcase</h2>
-    <div class="grid portfolio-grid">
-      <div class="portfolio-item">ACP Signboard</div>
-      <div class="portfolio-item">3D LED Letters</div>
-      <div class="portfolio-item">Shop Front</div>
-      <div class="portfolio-item">Glass Sticker</div>
-      <div class="portfolio-item">Light Box</div>
-      <div class="portfolio-item">Vehicle Branding</div>
-    </div>
-    <p class="note">Replace these boxes with your real project photos later.</p>
-  </section>
+    <section class="section container" id="services">
+      <div class="section-head reveal">
+        <div><p class="section-kicker">What we do</p><h2>Complete visual branding solutions.</h2></div>
+        <p>From the first idea to final installation, every detail is handled to give your business a stronger, more professional presence.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card reveal"><span class="service-no">01</span><div class="service-icon">▱</div><h3>3D Sign Boards</h3><p>Acrylic, stainless steel and built-up letters with premium depth and finish.</p></article>
+        <article class="service-card reveal delay-1"><span class="service-no">02</span><div class="service-icon">✦</div><h3>LED Signage</h3><p>Front-lit, back-lit and edge-lit signs engineered for strong visibility.</p></article>
+        <article class="service-card reveal delay-2"><span class="service-no">03</span><div class="service-icon">▦</div><h3>ACP Cladding</h3><p>Clean, modern shopfront cladding with durable outdoor-grade materials.</p></article>
+        <article class="service-card reveal"><span class="service-no">04</span><div class="service-icon">◇</div><h3>Glass Stickers</h3><p>Retail, supermarket, restaurant and office window graphics and frosting.</p></article>
+        <article class="service-card reveal delay-1"><span class="service-no">05</span><div class="service-icon">▰</div><h3>Light Boxes</h3><p>Indoor and outdoor illuminated displays for campaigns and storefronts.</p></article>
+        <article class="service-card reveal delay-2"><span class="service-no">06</span><div class="service-icon">➜</div><h3>Vehicle Branding</h3><p>Professional business graphics for cars, vans and commercial fleets.</p></article>
+      </div>
+    </section>
 
-  <section class="section split" id="about">
-    <div>
-      <p class="section-tag">About Us</p>
-      <h2>West End Advertising</h2>
-      <p>
-        We provide creative and durable signage solutions for shops, restaurants,
-        supermarkets, offices and commercial spaces. From design to manufacturing
-        and installation, we focus on clean finishing and premium presentation.
-      </p>
-    </div>
-    <div class="stats">
-      <div><strong>Design</strong><span>Creative concepts</span></div>
-      <div><strong>Manufacture</strong><span>Quality production</span></div>
-      <div><strong>Install</strong><span>Professional fitting</span></div>
-    </div>
-  </section>
+    <section class="section portfolio-wrap" id="portfolio">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><p class="section-kicker">Selected work</p><h2>Built to look premium from every angle.</h2></div>
+          <p>Add your completed project photos here later. The layout is already prepared for a clean portfolio presentation.</p>
+        </div>
+        <div class="portfolio-grid">
+          <article class="project project-large reveal"><div class="project-art art-one"><span>WESTEND</span><small>3D LED FACADE SIGNAGE</small></div><div class="project-meta"><span>Retail Signage</span><h3>Premium Shopfront</h3></div></article>
+          <article class="project reveal delay-1"><div class="project-art art-two"><span>OPEN</span><small>LIGHT BOX</small></div><div class="project-meta"><span>Illuminated Display</span><h3>LED Light Box</h3></div></article>
+          <article class="project reveal delay-2"><div class="project-art art-three"><span>24/7</span><small>GLASS GRAPHICS</small></div><div class="project-meta"><span>Window Branding</span><h3>Glass Sticker Design</h3></div></article>
+          <article class="project project-wide reveal"><div class="project-art art-four"><span>YOUR BRAND<br>ON THE MOVE</span><small>VEHICLE BRANDING</small></div><div class="project-meta"><span>Fleet Branding</span><h3>Commercial Vehicle Graphics</h3></div></article>
+        </div>
+      </div>
+    </section>
 
-  <section class="section contact" id="contact">
-    <p class="section-tag">Contact</p>
-    <h2>Let’s Start Your Signage Project</h2>
-    <p>Call or WhatsApp us for signboard, sticker, branding and advertising works.</p>
-    <a class="btn primary" href="https://wa.me/971525823455" target="_blank">+971 52 582 3455</a>
-  </section>
+    <section class="section container about" id="about">
+      <div class="about-panel reveal">
+        <div class="about-mark"><img src="assets/westend-logo.png" alt="Westend Advertising logo" /></div>
+        <div class="about-copy">
+          <p class="section-kicker">About Westend</p>
+          <h2>Creative ideas. Reliable production. Clean installation.</h2>
+          <p>Westend Advertising provides signage and branding solutions for shops, restaurants, supermarkets, offices and commercial spaces. We focus on clear design, durable materials and neat execution from concept to completion.</p>
+          <div class="about-points"><span>✓ Custom design</span><span>✓ Quality materials</span><span>✓ Professional fitting</span><span>✓ UAE service</span></div>
+        </div>
+      </div>
+    </section>
 
-  <a class="whatsapp" href="https://wa.me/971525823455" target="_blank">WhatsApp</a>
+    <section class="section container process">
+      <div class="section-head reveal"><div><p class="section-kicker">Our process</p><h2>Simple from idea to installation.</h2></div></div>
+      <div class="process-line">
+        <div class="process-step reveal"><span>01</span><h3>Discuss</h3><p>Share your requirement, size, location and style.</p></div>
+        <div class="process-step reveal delay-1"><span>02</span><h3>Design</h3><p>We prepare the concept and visual presentation.</p></div>
+        <div class="process-step reveal delay-2"><span>03</span><h3>Produce</h3><p>Your signage is manufactured with selected materials.</p></div>
+        <div class="process-step reveal delay-3"><span>04</span><h3>Install</h3><p>Our team completes fitting and final finishing.</p></div>
+      </div>
+    </section>
+
+    <section class="cta-section" id="contact">
+      <div class="container cta-box reveal">
+        <div><p class="section-kicker">Start your project</p><h2>Ready to upgrade your business appearance?</h2><p>Send your shop photo, dimensions or idea on WhatsApp and get started.</p></div>
+        <div class="cta-actions"><a class="btn btn-primary" href="https://wa.me/971525823455" target="_blank" rel="noopener">Chat on WhatsApp <span>↗</span></a><a class="phone" href="tel:+971525823455">+971 52 582 3455</a></div>
+      </div>
+    </section>
+  </main>
+
+  <a class="whatsapp-float" href="https://wa.me/971525823455" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><span>●</span> WhatsApp</a>
 
   <footer>
-    <p>© 2026 West End Advertising. All Rights Reserved.</p>
+    <div class="container footer-grid">
+      <a class="footer-logo" href="#top"><img src="assets/westend-logo.png" alt="Westend Advertising" /></a>
+      <p>Premium signage, branding and advertising solutions in the UAE.</p>
+      <div class="footer-links"><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Westend Advertising. All rights reserved.</span><a href="#top">Back to top ↑</a></div>
   </footer>
-
   <script src="script.js"></script>
 </body>
 </html>
